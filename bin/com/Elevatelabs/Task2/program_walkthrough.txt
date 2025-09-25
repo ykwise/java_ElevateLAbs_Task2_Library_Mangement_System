@@ -1,0 +1,49 @@
+Mini Library Management System 
+
+1.Book Class
+
+This class models a book in the library.
+
+It stores details like book ID, title, author, and a status flag indicating if the book is currently issued or available.
+
+The class includes methods to check if the book is issued, issue the book to a user, and return the book back to the library (making it available again).
+
+2.User Class
+
+This class represents a user or member of the library.
+
+It stores user ID and name to identify who borrows books from the library.
+
+3.Library Class
+
+This acts as the main controller managing all books and users in the system.
+
+It holds a collection of Book objects and User objects.
+
+The class provides methods to add new books and users, find books by their ID, issue books to users if available, and accept returned books.
+
+Before issuing a book, it checks if the book exists and is currently not issued.
+
+When issuing a book, it marks the book’s status as issued.
+
+When returning a book, it marks the book’s status as available again.
+
+4.Main Program
+
+Sets up the library by creating instances of Library, Book, and User.
+
+Adds sample books and users.
+
+Demonstrates issuing a book to a user, attempts to issue an already issued book, and returns a book.
+
+Prints clear messages to the console to show these operations step by step.
+
+->Key Concepts and Learning Points:
+
+Object-Oriented Programming (OOP) allows organizing data and functions logically with classes and objects representing real-world entities.
+
+The !book.isIssued() check ensures a book is only issued if it is currently available.
+
+The book.issueBook() function updates the status to indicate the book is borrowed.
+
+The program simulates a simple real-world library system and helps understand how multiple classes work together in Java.
